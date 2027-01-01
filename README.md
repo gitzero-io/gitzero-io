@@ -44,8 +44,6 @@ I like building apps and tools that make everyday things easier, and sharing the
 |---------|--------------|
 | ⛵ [**FreeSail**](https://github.com/gitzero-io/FreeSail) | Community software hub for apps, games, tools and more |
 | 🛡️ [**SideCheck**](https://github.com/gitzero-io/SideCheck) | Checks sideloaded TV apps and explains what each one can do |
-| 🏈 [**Sofa Sports**](https://github.com/gitzero-io/sofasports) | Live scores, NFL fantasy and a score overlay for your TV |
-| 📡 [**ProView TV**](https://github.com/gitzero-io/ProView-releases) | TV player for your own IPTV playlist, built for sports fans |
 | 🐟 [**Big Fish**](https://github.com/gitzero-io/bigfish) | Browser extension showing money flow on Kalshi and Polymarket |
 | 🧭 [**StreamPros Hub**](https://github.com/gitzero-io/Streampros-Hub) | Guides you through installing and launching streaming apps |
 
