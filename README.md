@@ -49,16 +49,6 @@ I like building apps and tools that make everyday things easier, and sharing the
 
 ---
 
-📫 **find me online:**
-
-<p align="center">
-  <a href="https://gitzero-io.github.io/FreeSail/">
-    <img src="https://emblem.xdan.cc/badge.svg?message=FreeSail&amp;style=cookie&amp;shape=6-sided-cookie&amp;seed=%23FF3B30&amp;theme=light&amp;font=outfit&amp;weight=bold&amp;logo=android&amp;iconSize=60&amp;valueSize=26&amp;outline=false" alt="FreeSail" height="90" />
-  </a>
-</p>
-
----
-
 🫶 **Followers**
 
 [![GitHub followers](https://emblem.xdan.cc/people/followers/gitzero-io.svg?seed=%23b3261e&theme=light&columns=6&limit=40&shapes=6-sided-cookie%2Cpuffy%2C4-leaf-clover&font=outfit)](https://github.com/gitzero-io?tab=followers)
