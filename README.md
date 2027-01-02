@@ -5,9 +5,9 @@
 
 ---
 
-## Hey! I'm Zero :)
+#### 🎧 Listening to
 
-I like building apps and tools that make everyday things easier, and sharing them for anyone to use. My main project right now is [FreeSail](https://github.com/gitzero-io/FreeSail), a community software hub for discovering, sharing and installing apps, games, tools and more.
+[![Spotify now playing](https://spotify-github-profile.kittinanx.com/api/view?uid=7p87xfurqf16igvcyxie88qio&cover_image=true&theme=default&show_offline=false&background_color=0d0203&bar_color=ff3b30&border_radius=10)](https://spotify-github-profile.kittinanx.com/api/view?uid=7p87xfurqf16igvcyxie88qio&redirect=true)
 
 #### 💻 What I work with
 
