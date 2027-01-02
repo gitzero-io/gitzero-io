@@ -36,11 +36,6 @@
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=gitzero-io&rank_icon=percentile&include_all_commits=true&disable_animations=true&bg_color=0d0203&title_color=ff3b30&icon_color=ff3b30&text_color=ffe1dc&ring_color=ff3b30&border_color=3a0608)](https://github.com/gitzero-io)
 
-<!-- Expressive Profile cards, refreshed by .github/workflows/expressive-profile.yml -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
-
 ---
 
 #### 📺 projects
