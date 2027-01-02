@@ -1,6 +1,8 @@
 <div align="center">
 <img src="./github-banner.png" alt="Zero" width="100%">
 
+#### 👋 Zero, 27
+
 [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=gitzero-io&theme=0)](https://git-wrapped.com/profiles/gitzero-io)
 
 ---
