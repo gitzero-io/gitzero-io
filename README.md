@@ -45,7 +45,6 @@
 | ⛵ [**FreeSail**](https://github.com/gitzero-io/FreeSail) | Community software hub for apps, games, tools and more |
 | 🛡️ [**SideCheck**](https://github.com/gitzero-io/SideCheck) | Checks sideloaded TV apps and explains what each one can do |
 | 🐟 [**Big Fish**](https://github.com/gitzero-io/bigfish) | Browser extension showing money flow on Kalshi and Polymarket |
-| 🧭 [**StreamPros Hub**](https://github.com/gitzero-io/Streampros-Hub) | Guides you through installing and launching streaming apps |
 
 ---
 
